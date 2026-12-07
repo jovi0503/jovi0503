@@ -1,4 +1,4 @@
-# Olá, sou o João Vitor 👋
+# Olá, Seja Bem vindo!
 
 Desenvolvedor **Front-end / Full Stack** em Salvador, BA. Construo interfaces em **React + TypeScript**,
 apps em **React Native** e sistemas em **PHP/Laravel**. Estudante de Ciência da Computação (UNIFACS, 2027.2).
