@@ -92,7 +92,8 @@ Sistema que tirou uma transportadora da planilha: mostra lucro e margem por viag
 
 `React` `TypeScript` `Firebase` `Vitest`
 
-✅ **Em uso pelo cliente** · código fechado
+✅ **Em uso pelo cliente** · código aberto<br/>
+<a href="https://github.com/jovi0503/JV-Multicargas"><img src="https://img.shields.io/badge/Ver_código-161B22?style=flat-square&logo=github&logoColor=58A6FF" /></a>
 
 </td>
 </tr>
