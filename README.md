@@ -88,7 +88,7 @@ App que conecta clientes a motoristas de carreto disponíveis no mapa. Assumi a 
 <td width="50%" valign="top">
 
 ### 📊 JV Logs
-Sistema que tirou uma transportadora da planilha: mostra lucro e margem por viagem, por km e por dia, controla abastecimentos e despesas e calcula o frete mínimo para a margem desejada. Cada empresa só enxerga os próprios dados.
+Sistema que tirou duas transportadoras da planilha: mostra lucro e margem por viagem, por km e por dia, controla abastecimentos e despesas e calcula o frete mínimo para a margem desejada. Cada empresa só enxerga os próprios dados.
 
 `React` `TypeScript` `Firebase` `Vitest`
 
